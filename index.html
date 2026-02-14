@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Shree — Happy Valentine's Day</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="confetti-canvas"></canvas>
+
+    <main class="stage">
+      <div class="card">
+        <div id="bigHeart" class="big-heart" role="button" tabindex="0" aria-label="Big heart - click to send love"></div>
+        <h1 class="title">For Shree</h1>
+        <p class="subtitle" id="typewriter" aria-live="polite"></p>
+
+        <div class="controls">
+          <button id="surpriseBtn">Surprise Me ❤️</button>
+          <button id="toggleHearts">Toggle Hearts</button>
+        </div>
+
+        <div class="proposal" id="proposal">
+          <h3>Will you marry me, Shree?</h3>
+          <div class="proposal-actions">
+            <button id="proposeYes" class="yes">Yes, forever ❤️</button>
+            <button id="proposeMaybe" class="maybe">Maybe ✨</button>
+            <button id="proposeNo" class="no">Not yet</button>
+          </div>
+          <p id="proposalResult" class="proposal-result" aria-live="polite"></p>
+        </div>
+
+        <div class="poem" id="poemModal" hidden>
+          <button id="closePoem" class="close">✕</button>
+          <h2>For Shree</h2>
+          <p id="poemText">When the world feels loud, your name is my quiet. — With all my heart.</p>
+        </div>
+        <p class="hint">Tip: Click the big heart or press <strong>Enter</strong> for a surprise. Press <strong>H</strong> to toggle hearts, <strong>L</strong> for a love note.</p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
